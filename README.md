@@ -72,6 +72,20 @@ I'm a boy from Uttarakhand, India, who loves working on computers. I spend my ti
 ---
 <p align="center">✦</p>
 
+#### GitHub stats
+
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" width="100%" />
+
+<p>
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" width="49%" />
+</p>
+
+<p>
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages by Repo" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages by Commit" width="49%" />
+</p>
+
 #### GitHub streak
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=iamsandeep-sm&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
