@@ -72,25 +72,28 @@ I'm a boy from Uttarakhand, India, who loves working on computers. I spend my ti
 ---
 <p align="center">✦</p>
 
-#### GitHub stats
-
-<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" width="484" />
-
-<p>
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" width="240" />
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" width="240" />
-</p>
-
-<p>
-  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages by Repo" width="240" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages by Commit" width="240" />
-</p>
-
 #### GitHub streak
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=iamsandeep-sm&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=iamsandeep-sm&theme=tokyonight&hide_border=true&card_width=670)](https://git.io/streak-stats)
 
 #### Activity-Graph
 
-<img src="https://github-readme-activity-graph-jet-phi.vercel.app/graph?username=iamsandeep-sm&bg_color=0d1117&color=ffffff&line=8A63FF&point=ffffff&area=true&area_color=8A63FF&hide_border=true&title_color=8A63FF" alt="Sandeep's Contribution Graph" />
+<img src="https://github-readme-activity-graph-jet-phi.vercel.app/graph?username=iamsandeep-sm&bg_color=0d1117&color=ffffff&line=8A63FF&point=ffffff&area=true&area_color=8A63FF&hide_border=true&title_color=8A63FF" alt="Sandeep's Contribution Graph" width="670" />
+
+#### GitHub stats
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" width="495" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" width="245" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" width="245" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages by Repo" width="245" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages by Commit" width="245" />
+</p>
+
 </div>
