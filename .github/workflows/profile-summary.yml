@@ -23,3 +23,15 @@ jobs:
           BRANCH_NAME: "main"
           UTC_OFFSET: 5.5
           EXCLUDE: ""
+          AUTO_PUSH: false   # we commit ourselves after merging the language cards
+
+      - name: Merge language cards into one card
+        run: python3 .github/scripts/merge_language_cards.py profile-summary-card-output/github_dark
+
+      - name: Commit and push
+        run: |
+          git config user.name "profile-summary-cards[bot]"
+          git config user.email "profile-summary-cards-bot@example.com"
+          git add profile-summary-card-output
+          git diff --cached --quiet || git commit -m "Generate profile summary cards"
+          git push
