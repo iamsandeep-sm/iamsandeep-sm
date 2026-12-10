@@ -74,7 +74,7 @@ I'm a boy from Uttarakhand, India, who loves working on computers. I spend my ti
 
 #### GitHub streak
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=iamsandeep-sm&theme=tokyonight&hide_border=true&card_width=670)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=iamsandeep-sm&theme=tokyonight&hide_border=true&card_width=670&background=0d1117)](https://git.io/streak-stats)
 
 #### Activity-Graph
 
@@ -87,13 +87,7 @@ I'm a boy from Uttarakhand, India, who loves working on computers. I spend my ti
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" width="245" />
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" width="245" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages by Repo" width="245" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages by Commit" width="245" />
+  <img src="./profile-summary-card-output/github_dark/5-languages-combined.svg" alt="Top Languages by Repo and Commit" width="495" />
 </p>
 
 </div>
